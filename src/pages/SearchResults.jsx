@@ -1,5 +1,4 @@
 import { useEffect, useState } from "react";
-// 1. Updated import: Switch from next/navigation to react-router-dom
 import { useSearchParams } from "react-router-dom"; 
 import { Search } from "lucide-react";
 import NavBar from "../components/NavBar";
@@ -7,7 +6,6 @@ import MovieCard from "../components/MovieCard";
 import { searchMovies, fetchGenres } from "../services/api";
 
 export default function SearchResultsPage() {
-    // 2. React Router's useSearchParams returns [params, setParams]
     const [searchParams] = useSearchParams();
     const query = searchParams.get("q") ?? "";
     
@@ -33,7 +31,7 @@ export default function SearchResultsPage() {
             }
         }
         load();
-    }, [query]); // This triggers every time the URL query changes
+    }, [query]);
 
     return (
         <>
