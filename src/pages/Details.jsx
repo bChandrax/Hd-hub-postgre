@@ -1,12 +1,10 @@
 import { useEffect, useState } from "react";
-// 1. Updated import for React Router
 import { useSearchParams, Link } from "react-router-dom"; 
 import { Play, Bookmark, ArrowLeft, Star, Clock, Calendar } from "lucide-react";
 import NavBar from "../components/NavBar";
 import { fetchMovieDetails, IMG_ORIGINAL, IMG_BASE } from "../services/api";
 
 export default function DetailsPage() {
-    // 2. React Router's useSearchParams returns an array
     const [searchParams] = useSearchParams();
     const id = searchParams.get("id");
     
@@ -22,7 +20,7 @@ export default function DetailsPage() {
             } catch (error) {
                 console.error("Failed to fetch movie:", error);
             } finally {
-                setLoading(false); // This will now actually get called!
+                setLoading(false);
             }
         }
         load();
