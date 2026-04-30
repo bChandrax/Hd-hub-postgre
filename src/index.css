@@ -1632,3 +1632,15 @@ input:focus {
     .signin { padding-bottom: 24vh; padding-top: 0; }
     .CreateAcc { padding-top: 24vh; padding-bottom: 0; }
 }
+
+footer {
+    background-color: var(--background2);
+    color: var(--maintextcolor2);
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 0.8rem;
+    font-family: 'Comic Sans Ms', cursive;
+    border-top: 1px solid var(--accentcolor1);
+    width: 100%;
+    margin-top: 2rem;
+}
