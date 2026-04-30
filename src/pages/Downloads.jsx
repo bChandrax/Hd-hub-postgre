@@ -5,7 +5,7 @@ import NavBar from "../components/NavBar";
 const MOCK_DOWNLOADS = [
     { id: 1, title: "Top Gun Maverick", size: "2.1 GB", quality: "1080p", status: "complete" },
     { id: 2, title: "The Batman", size: "1.8 GB", quality: "1080p", status: "complete" },
-    { id: 3, title: "Spider-Man: No Way Home", size: "3.4 GB", quality: "4K", status: "downloading", progress: 64 },
+    { id: 3, title: "Spider-Man: Homeless", size: "3.4 GB", quality: "4K", status: "downloading", progress: 64 },
 ];
 
 export default function DownloadsPage() {
