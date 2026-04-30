@@ -6,8 +6,6 @@ const pool = new Pool({
   ssl: { rejectUnauthorized: false }
 });
 
-// ─── Create tables if they don't exist ───────────────────────────────────────
-
 await pool.query(`
   CREATE TABLE IF NOT EXISTS users (
     id         SERIAL PRIMARY KEY,
