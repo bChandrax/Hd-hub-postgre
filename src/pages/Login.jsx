@@ -14,13 +14,11 @@ export default function LoginPage() {
     const passRef   = useRef(null);
     const [hasSlid, setHasSlid] = useState(false);
 
-    // signin refs
     const signinHeaderRef = useRef(null);
     const signinForgotRef = useRef(null);
     const signinInputRef  = useRef(null);
     const signinButtonRef = useRef(null);
 
-    // createacc refs
     const creHeaderRef = useRef(null);
     const creForgotRef = useRef(null);
     const creInputRef  = useRef(null);
@@ -29,7 +27,6 @@ export default function LoginPage() {
     const signinRefs = [signinHeaderRef, signinForgotRef, signinInputRef, signinButtonRef];
     const creRefs    = [creHeaderRef,    creForgotRef,    creInputRef,    creButtonRef];
 
-    // form state
     const [signInEmail,    setSignInEmail]    = useState("");
     const [signInPassword, setSignInPassword] = useState("");
     const [regName,        setRegName]        = useState("");
@@ -68,11 +65,6 @@ export default function LoginPage() {
         setRefs(creRefs,    "translateX(-30vw)",  "transform 0.5s ease");
     }
 
-    // ── Mobile animation (vertical) ───────────────────────────────────────────
-    //
-    // On mobile the .pass is position:fixed so it moves independently.
-    // The slider moves the signin/register panels (translateY).
-    // The pass sweeps from bottom → off top → settles at top (and reverse).
 
     function mobileToCre() {
         // 1. Slide main track up so Register panel comes into view
